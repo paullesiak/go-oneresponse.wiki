@@ -1,0 +1,3 @@
+go-oneresponse is a very simple library, that is meant to just provide functionality equivalent to what I previously saw on a global load balancer, where it would attempt to resolve from multiple dns servers, and provide the response with the most rapid response. 
+
+In my use case, I am using it in that exact way, but I figure this might be useful for others. I've made every effort of what I've been knowledgeable enough to anticipate, to avoid leaking go-routines and other resources. I realize that launching a method and just ignoring its results is somewhat abnormal, and I'm just hoping the golang garbage collector will properly clean up the left over results in the channel, etc. Maybe I should attempt to be more proactive about this. Phase 0.2 stuff...
